@@ -1,0 +1,27 @@
+<svg width="140" height="40" viewBox="0 0 140 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Compact Test Tube Icon -->
+  <g id="test-tube-compact">
+    <!-- Tube body -->
+    <path d="M8 4 L8 30 Q8 35 12.5 35 L17.5 35 Q22 35 22 30 L22 4 Z" fill="#3B82F6" opacity="0.2"/>
+    <path d="M8 4 L8 30 Q8 35 12.5 35 L17.5 35 Q22 35 22 30 L22 4" stroke="#3B82F6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    
+    <!-- Liquid inside -->
+    <path d="M9.5 22 L9.5 30 Q9.5 33.5 12.5 33.5 L17.5 33.5 Q20.5 33.5 20.5 30 L20.5 22 Z" fill="#3B82F6" opacity="0.85"/>
+    
+    <!-- Bubbles -->
+    <circle cx="13" cy="26" r="1.5" fill="#60A5FA" opacity="0.7"/>
+    <circle cx="17" cy="28" r="1.2" fill="#60A5FA" opacity="0.7"/>
+    <circle cx="15" cy="24" r="1" fill="#60A5FA" opacity="0.7"/>
+    
+    <!-- Top rim -->
+    <rect x="6.5" y="2" width="17" height="2.5" rx="1.25" fill="#3B82F6"/>
+    <line x1="6.5" y1="3.5" x2="23.5" y2="3.5" stroke="#1E40AF" stroke-width="1"/>
+  </g>
+  
+  <!-- Testra Text - Compact -->
+  <g id="text-compact">
+    <text x="32" y="28" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#1E293B">
+      Testra
+    </text>
+  </g>
+</svg>

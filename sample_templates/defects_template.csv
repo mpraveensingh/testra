@@ -1,0 +1,6 @@
+Title,Description,Severity,Status
+"Login button not responding","When clicking the login button, nothing happens. No error message displayed.",critical,open
+"Cart total calculation incorrect","Shopping cart shows wrong total when applying discount code",high,in_progress
+"Profile image upload fails","Users unable to upload profile images larger than 1MB",medium,open
+"Search results pagination broken","Pagination controls on search results page are not functional",medium,resolved
+"Email notifications delayed","Password reset emails arrive 10-15 minutes late",low,open

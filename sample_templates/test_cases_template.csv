@@ -1,0 +1,18 @@
+Title,Description,Steps,Expected Result,Priority,Status
+"Login with valid credentials","Test login functionality with correct username and password","1. Navigate to login page
+2. Enter valid username
+3. Enter valid password
+4. Click Login button","User should be logged in and redirected to dashboard",high,active
+"Login with invalid password","Test login with wrong password","1. Navigate to login page
+2. Enter valid username
+3. Enter invalid password
+4. Click Login button","Error message should be displayed: 'Invalid credentials'",medium,active
+"Add item to cart","Test adding products to shopping cart","1. Browse product catalog
+2. Click on a product
+3. Select quantity
+4. Click 'Add to Cart' button","Item should appear in cart with correct quantity",high,active
+"Checkout process","Complete order checkout flow","1. Add items to cart
+2. Click 'Checkout'
+3. Enter shipping information
+4. Enter payment details
+5. Confirm order","Order confirmation page should display with order number",critical,active

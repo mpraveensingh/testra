@@ -1,0 +1,20 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Simple Test Tube for Favicon -->
+  <rect width="32" height="32" rx="6" fill="#3B82F6"/>
+  
+  <g transform="translate(8, 4)">
+    <!-- Tube body - simplified -->
+    <path d="M3 2 L3 22 Q3 26 8 26 Q13 26 13 22 L13 2 Z" fill="#FFFFFF" opacity="0.3"/>
+    <path d="M3 2 L3 22 Q3 26 8 26 Q13 26 13 22 L13 2" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    
+    <!-- Liquid -->
+    <path d="M4 16 L4 22 Q4 25 8 25 Q12 25 12 22 L12 16 Z" fill="#FFFFFF" opacity="0.9"/>
+    
+    <!-- Bubbles -->
+    <circle cx="7" cy="19" r="1.2" fill="#93C5FD"/>
+    <circle cx="9" cy="21" r="1" fill="#93C5FD"/>
+    
+    <!-- Top rim -->
+    <rect x="2" y="0" width="12" height="2.5" rx="1.25" fill="#FFFFFF"/>
+  </g>
+</svg>

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Testra Logo Showcase</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            background: #f8fafc;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            text-align: center;
+            color: #1e293b;
+            margin-bottom: 40px;
+            font-size: 48px;
+        }
+        
+        .tagline {
+            text-align: center;
+            color: #64748b;
+            margin-bottom: 60px;
+            font-size: 20px;
+        }
+        
+        .section {
+            background: white;
+            border-radius: 16px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        
+        .section h2 {
+            color: #1e293b;
+            margin-bottom: 24px;
+            font-size: 28px;
+        }
+        
+        .logo-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 40px;
+            background: #f8fafc;
+            border-radius: 12px;
+            margin-bottom: 16px;
+            min-height: 150px;
+        }
+        
+        .logo-container.dark {
+            background: #1e293b;
+        }
+        
+        .info {
+            color: #64748b;
+            font-size: 14px;
+            margin-top: 8px;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 24px;
+            margin-top: 32px;
+        }
+        
+        .color-box {
+            padding: 24px;
+            border-radius: 12px;
+            text-align: center;
+            color: white;
+        }
+        
+        .color-box h3 {
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+        
+        .color-box p {
+            font-size: 14px;
+            opacity: 0.9;
+        }
+        
+        .primary { background: #3B82F6; }
+        .dark-blue { background: #2563EB; }
+        .light-blue { background: #60A5FA; }
+        .lighter-blue { background: #93C5FD; color: #1e293b; }
+        
+        .usage-example {
+            background: #f8fafc;
+            border-radius: 12px;
+            padding: 24px;
+            margin-top: 24px;
+        }
+        
+        .usage-example h3 {
+            color: #1e293b;
+            margin-bottom: 16px;
+        }
+        
+        code {
+            background: #e2e8f0;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 14px;
+            color: #475569;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🧪 Testra Logo Showcase</h1>
+        <p class="tagline">Professional branding for your test management tool</p>
+        
+        <!-- Full Logo -->
+        <div class="section">
+            <h2>Full Logo</h2>
+            <div class="logo-container">
+                <img src="logo.svg" alt="Testra Full Logo" style="max-width: 100%;">
+            </div>
+            <p class="info">📏 200x60px • Use on landing pages, headers, and presentations</p>
+        </div>
+        
+        <!-- Dark Mode Logo -->
+        <div class="section">
+            <h2>Dark Mode Logo</h2>
+            <div class="logo-container dark">
+                <img src="logo-dark.svg" alt="Testra Dark Logo" style="max-width: 100%;">
+            </div>
+            <p class="info">📏 200x60px • Use on dark backgrounds</p>
+        </div>
+        
+        <!-- Horizontal Logo -->
+        <div class="section">
+            <h2>Horizontal Logo (Navigation)</h2>
+            <div class="logo-container">
+                <img src="logo-horizontal.svg" alt="Testra Horizontal Logo" style="max-width: 100%;">
+            </div>
+            <p class="info">📏 140x40px • Perfect for navigation bars and compact spaces</p>
+        </div>
+        
+        <!-- Icon Only -->
+        <div class="section">
+            <h2>Icon Only</h2>
+            <div class="logo-container">
+                <img src="icon.svg" alt="Testra Icon" width="120" height="120">
+            </div>
+            <p class="info">📏 64x64px • Use for app icons, favicons, and small spaces</p>
+        </div>
+        
+        <!-- Favicon -->
+        <div class="section">
+            <h2>Favicon</h2>
+            <div class="logo-container">
+                <img src="favicon.svg" alt="Testra Favicon" width="64" height="64">
+            </div>
+            <p class="info">📏 32x32px • Optimized for browser tabs (shown larger here)</p>
+        </div>
+        
+        <!-- Color Palette -->
+        <div class="section">
+            <h2>Color Palette</h2>
+            <div class="grid">
+                <div class="color-box primary">
+                    <h3>Primary Blue</h3>
+                    <p>#3B82F6</p>
+                </div>
+                <div class="color-box dark-blue">
+                    <h3>Dark Blue</h3>
+                    <p>#2563EB</p>
+                </div>
+                <div class="color-box light-blue">
+                    <h3>Light Blue</h3>
+                    <p>#60A5FA</p>
+                </div>
+                <div class="color-box lighter-blue">
+                    <h3>Lighter Blue</h3>
+                    <p>#93C5FD</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Usage Examples -->
+        <div class="section">
+            <h2>Usage Examples</h2>
+            
+            <div class="usage-example">
+                <h3>In React/Next.js</h3>
+                <p><code>&lt;Logo variant="horizontal" /&gt;</code></p>
+                <p style="margin-top: 12px; color: #64748b;">Import from components/Logo.tsx</p>
+            </div>
+            
+            <div class="usage-example">
+                <h3>As Image</h3>
+                <p><code>&lt;img src="/logo.svg" alt="Testra" /&gt;</code></p>
+            </div>
+            
+            <div class="usage-example">
+                <h3>In Navigation</h3>
+                <div style="background: white; padding: 16px; border-radius: 8px; margin-top: 12px; border: 1px solid #e2e8f0;">
+                    <img src="logo-horizontal.svg" alt="Testra" height="32">
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <div style="text-align: center; margin-top: 60px; color: #64748b;">
+            <p>All logos are SVG format • Scalable to any size • Ready to use</p>
+            <p style="margin-top: 12px;">📖 See LOGO_GUIDE.md for complete documentation</p>
+        </div>
+    </div>
+</body>
+</html>

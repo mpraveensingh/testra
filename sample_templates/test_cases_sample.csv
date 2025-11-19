@@ -1,0 +1,40 @@
+Title,Description,Steps,Expected Result,Priority,Status
+"Login with valid credentials","Test that users can login with correct username and password","1. Navigate to login page
+2. Enter valid username
+3. Enter valid password
+4. Click login button","User should be logged in and redirected to dashboard",high,active
+"Login with invalid credentials","Test that login fails with incorrect password","1. Navigate to login page
+2. Enter valid username
+3. Enter incorrect password
+4. Click login button","Error message should be displayed and user remains on login page",high,active
+"Password reset flow","Verify password reset email is sent and works","1. Click 'Forgot Password' link
+2. Enter email address
+3. Check email for reset link
+4. Click reset link
+5. Enter new password
+6. Confirm new password","Password should be reset and user can login with new password",medium,active
+"Registration with valid data","Test new user registration process","1. Navigate to registration page
+2. Enter valid email
+3. Enter password
+4. Confirm password
+5. Click register button","Account should be created and confirmation email sent",high,active
+"Search functionality","Test search returns correct results","1. Navigate to search page
+2. Enter search term
+3. Click search button","Relevant results should be displayed",medium,active
+"Empty cart checkout","Verify user cannot checkout with empty cart","1. Navigate to cart page
+2. Ensure cart is empty
+3. Click checkout button","Error message should appear indicating cart is empty",low,active
+"Add item to cart","Test adding product to shopping cart","1. Navigate to product page
+2. Select quantity
+3. Click 'Add to Cart' button","Product should be added to cart and cart count updated",critical,active
+"Remove item from cart","Test removing product from cart","1. Add item to cart
+2. Navigate to cart page
+3. Click remove button","Item should be removed and cart total updated",medium,active
+"Profile update","Test user can update their profile information","1. Navigate to profile page
+2. Update name field
+3. Update email field
+4. Click save button","Profile should be updated with success message",medium,active
+"Image upload","Verify users can upload profile picture","1. Navigate to profile page
+2. Click upload image button
+3. Select image file
+4. Click upload","Image should be uploaded and displayed as profile picture",low,active
