@@ -32,6 +32,64 @@ export interface Database {
           created_by?: string
         }
       }
+      project_members: {
+        Row: {
+          id: string
+          project_id: string
+          user_id: string
+          role: 'owner' | 'admin' | 'editor' | 'viewer'
+          created_at: string
+        }
+        Insert: {
+          id?: string
+          project_id: string
+          user_id: string
+          role: 'owner' | 'admin' | 'editor' | 'viewer'
+          created_at?: string
+        }
+        Update: {
+          id?: string
+          project_id?: string
+          user_id?: string
+          role?: 'owner' | 'admin' | 'editor' | 'viewer'
+          created_at?: string
+        }
+      }
+      project_invitations: {
+        Row: {
+          id: string
+          project_id: string
+          email: string
+          role: 'admin' | 'editor' | 'viewer'
+          invited_by: string
+          token: string
+          status: 'pending' | 'accepted' | 'expired'
+          created_at: string
+          expires_at: string
+        }
+        Insert: {
+          id?: string
+          project_id: string
+          email: string
+          role: 'admin' | 'editor' | 'viewer'
+          invited_by: string
+          token: string
+          status?: 'pending' | 'accepted' | 'expired'
+          created_at?: string
+          expires_at?: string
+        }
+        Update: {
+          id?: string
+          project_id?: string
+          email?: string
+          role?: 'admin' | 'editor' | 'viewer'
+          invited_by?: string
+          token?: string
+          status?: 'pending' | 'accepted' | 'expired'
+          created_at?: string
+          expires_at?: string
+        }
+      }
       test_cases: {
         Row: {
           id: string
@@ -194,6 +252,53 @@ export interface Database {
           comment?: string | null
           executed_by?: string
           executed_at?: string
+        }
+      }
+      defects: {
+        Row: {
+          id: string
+          project_id: string
+          title: string
+          description: string | null
+          severity: 'low' | 'medium' | 'high' | 'critical'
+          status: 'open' | 'in_progress' | 'resolved' | 'closed' | 'reopened'
+          test_case_id: string | null
+          test_result_id: string | null
+          reported_by: string
+          assigned_to: string | null
+          created_at: string
+          updated_at: string
+          resolved_at: string | null
+        }
+        Insert: {
+          id?: string
+          project_id: string
+          title: string
+          description?: string | null
+          severity?: 'low' | 'medium' | 'high' | 'critical'
+          status?: 'open' | 'in_progress' | 'resolved' | 'closed' | 'reopened'
+          test_case_id?: string | null
+          test_result_id?: string | null
+          reported_by: string
+          assigned_to?: string | null
+          created_at?: string
+          updated_at?: string
+          resolved_at?: string | null
+        }
+        Update: {
+          id?: string
+          project_id?: string
+          title?: string
+          description?: string | null
+          severity?: 'low' | 'medium' | 'high' | 'critical'
+          status?: 'open' | 'in_progress' | 'resolved' | 'closed' | 'reopened'
+          test_case_id?: string | null
+          test_result_id?: string | null
+          reported_by?: string
+          assigned_to?: string | null
+          created_at?: string
+          updated_at?: string
+          resolved_at?: string | null
         }
       }
       shared_steps: {
