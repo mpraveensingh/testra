@@ -14,6 +14,7 @@ export interface Database {
           id: string
           name: string
           description: string | null
+          project_prefix: string | null
           created_at: string
           created_by: string
         }
@@ -21,6 +22,7 @@ export interface Database {
           id?: string
           name: string
           description?: string | null
+          project_prefix?: string | null
           created_at?: string
           created_by: string
         }
@@ -28,6 +30,7 @@ export interface Database {
           id?: string
           name?: string
           description?: string | null
+          project_prefix?: string | null
           created_at?: string
           created_by?: string
         }
@@ -101,6 +104,8 @@ export interface Database {
           priority: 'low' | 'medium' | 'high' | 'critical'
           status: 'draft' | 'active' | 'deprecated'
           folder_id: string | null
+          test_case_number: number | null
+          test_case_id: string | null
           // Extended fields
           preconditions: string | null
           postconditions: string | null
@@ -129,6 +134,8 @@ export interface Database {
           priority?: 'low' | 'medium' | 'high' | 'critical'
           status?: 'draft' | 'active' | 'deprecated'
           folder_id?: string | null
+          test_case_number?: number | null
+          test_case_id?: string | null
           // Extended fields
           preconditions?: string | null
           postconditions?: string | null
@@ -157,6 +164,8 @@ export interface Database {
           priority?: 'low' | 'medium' | 'high' | 'critical'
           status?: 'draft' | 'active' | 'deprecated'
           folder_id?: string | null
+          test_case_number?: number | null
+          test_case_id?: string | null
           // Extended fields
           preconditions?: string | null
           postconditions?: string | null
